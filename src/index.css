@@ -30,6 +30,8 @@ body {
   place-items: center;
   min-width: 100vw;
   min-height: 100vh;
+  overflow: hidden;
+  overscroll-behavior: none;
 }
 
 h1 {

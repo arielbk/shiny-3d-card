@@ -3,8 +3,8 @@ import styled from '@emotion/styled';
 import { BsGithub } from 'react-icons/bs';
 
 const Container = styled.div`
-  width: 300px;
-  height: 400px;
+  width: min(300px, 80vw);
+  aspect-ratio: 3 / 4;
   border-radius: 20px;
   padding: 1rem 2rem;
   border: 1px solid rgba(200 200 200 / 0.2);
